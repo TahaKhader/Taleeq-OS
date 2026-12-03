@@ -1,0 +1,36 @@
+# حزمة لغة طليق: العربية
+# يمكن إسقاط ملف جديد في ‎/usr/share/taleeq/locales‎ لإضافة لغة دون إعادة بناء النظام.
+code = ar
+name = Arabic
+native_name = العربية
+direction = rtl
+version = 1
+
+[strings]
+brand.os = Taleeq OS
+brand.kernel = HUR Kernel
+brand.kernel_version = HUR Kernel v1.0 (x86_64)
+brand.tagline = نظامٌ طليق من مصر
+
+wizard.title = طليق
+wizard.subtitle = نواة HUR - نظامٌ طليق من مصر
+wizard.live = ابدأ طليق (مباشر)
+wizard.install = ثبّت طليق
+wizard.safe = الوضع الآمن / التصحيح
+wizard.hint = أعلى/أسفل: اختر   L: English   Enter: ابدأ
+wizard.ready = جارٍ بدء نواة HUR...
+wizard.protocol = بروتوكول إقلاع طليق ٢
+
+splash.initializing = جارٍ تهيئة العتاد...
+splash.loading_kernel = جارٍ تحميل نواة HUR...
+splash.starting = جارٍ إقلاع طليق...
+
+kernel.welcome = مرحبًا بك في طليق
+kernel.subtitle = نواة HUR على x86_64 - قيد الإقلاع
+kernel.alive = نواة HUR تعمل
+kernel.mode.live = وضع مباشر وسطح مكتب
+kernel.mode.install = المثبّت
+kernel.mode.safe = الوضع الآمن / التصحيح
+kernel.halted = النظام خامل - المجدول في المرحلة ٣ب
+kernel.dmesg = سجل إقلاع نواة HUR
+kernel.uptime = مدة التشغيل

@@ -1,0 +1,15 @@
+[package]
+name = "taleeq-uefi-bootloader"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+autobins = false
+
+[[bin]]
+name = "taleeq-uefi-bootloader"
+path = "src/main.rs"
+
+[dependencies]
+taleeq-boot-protocol = { path = "../../boot-protocol" }
+taleeq-locale = { path = "../../libs/locale" }

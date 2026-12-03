@@ -1,0 +1,36 @@
+# Taleeq OS language pack: English (source language)
+# Drop a new file in /usr/share/taleeq/locales to add a language at runtime.
+code = en
+name = English
+native_name = English
+direction = ltr
+version = 1
+
+[strings]
+brand.os = Taleeq OS
+brand.kernel = HUR Kernel
+brand.kernel_version = HUR Kernel v1.0 (x86_64)
+brand.tagline = The unbound Egyptian OS
+
+wizard.title = Taleeq OS
+wizard.subtitle = HUR Kernel - The unbound Egyptian OS
+wizard.live = Taleeq OS (HUR Kernel x86_64) - Live & Desktop Mode
+wizard.install = Taleeq OS (HUR Kernel x86_64) - Install
+wizard.safe = Taleeq OS (HUR Kernel x86_64) - Safe Graphics / Verbose Mode
+wizard.hint = Up/Down: choose   L: Arabic   Enter: boot
+wizard.ready = Starting HUR Kernel...
+wizard.protocol = Taleeq Boot Protocol v2
+
+splash.initializing = Initializing hardware...
+splash.loading_kernel = Loading HUR Kernel...
+splash.starting = Starting Taleeq OS...
+
+kernel.welcome = Welcome to Taleeq OS
+kernel.subtitle = HUR Kernel x86_64 - bootstrapping
+kernel.alive = HUR Kernel is alive
+kernel.mode.live = Live & Desktop Mode
+kernel.mode.install = Installer
+kernel.mode.safe = Safe Graphics / Verbose Mode
+kernel.halted = System idle - scheduler arrives in Phase 3B
+kernel.dmesg = HUR Kernel boot log (dmesg)
+kernel.uptime = uptime

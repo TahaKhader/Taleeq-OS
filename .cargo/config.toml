@@ -1,0 +1,6 @@
+[target.x86_64-unknown-uefi]
+rustflags = ["-C", "link-arg=/subsystem:efi_application", "-C", "link-arg=/entry:efi_main", "-C", "link-arg=/nodefaultlib"]
+
+[target.x86_64-unknown-none]
+linker = "rust-lld"
+rustflags = ["-C", "link-arg=-Tkernel/linker.ld", "-C", "link-arg=-no-pie", "-C", "relocation-model=static", "-C", "code-model=kernel"]
